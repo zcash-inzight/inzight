@@ -1,0 +1,83 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+
+# Next.js
+/.next/
+/out/
+
+# Production
+/build
+
+# Misc
+.DS_Store
+*.pem
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local env files
+.env*.local
+.env
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+*~
+
+# Database
+*.db
+*.sqlite
+
+# Resources & Chats
+resources/
+_resources/
+**/resources/
+chats/
+**/chats/
+
+# Additional Logs
+pnpm-debug.log*
+.pnpm-debug.log*
+
+# Package Manager Cache
+.pnpm-store/
+.pnpm/
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+
+# Testing (extended)
+.nyc_output/
+
+# IDE (extended)
+.LSP*
+.LSOverride
+*.iml
+
+# OS (extended)
+.AppleDouble
+.LSOverride
+
+# Temporary
+*.tmp
+*.temp
+
+# Backend/Server specific
+.cache/
+dump.rdb
